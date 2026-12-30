@@ -3,6 +3,8 @@
 Senior Data Scientist → AI builder. I use LLMs to ship tools I actually want to exist — and I **measure** whether they actually work.
 Working at the intersection of **AI · evals · finance · product**.
 
+[Personal website](https://vigneshbalaji.com/)
+
 ---
 
 ### 📚 Research · December 2026
